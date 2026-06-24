@@ -358,6 +358,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
+- <img src="https://raw.githubusercontent.com/lacausecrypto/mcp-sports-hub/main/assets/logo.png" height="14"/> [Sports Hub](https://github.com/lacausecrypto/mcp-sports-hub) - Unified server aggregating 41 sports-data providers (~396 tools): live scores, standings, player stats, betting odds, F1/MotoGP/NASCAR, esports, and chess across NFL, NBA, MLB, NHL, soccer, tennis, cricket, golf, and MMA. Most providers need no API key.
 
 <br />
 
